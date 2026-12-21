@@ -1,5 +1,5 @@
 <a href="https://matiasdagostino.me">
-  <img src="./assets/header.svg" alt="Matías D'Agostino, Full-Stack Developer. Open to work." width="100%" />
+  <img src="./assets/encabezado.svg" alt="Matías D'Agostino, Full-Stack Developer. Open to work." width="100%" />
 </a>
 
 <p align="center">
@@ -61,5 +61,5 @@
 <br/>
 
 <a href="mailto:codewtato@gmail.com">
-  <img src="./assets/footer.svg" alt="Let's talk? codewtato@gmail.com · matiasdagostino.me · Paraná, Argentina" width="100%" />
+  <img src="./assets/cierre.svg" alt="Let's talk? codewtato@gmail.com · matiasdagostino.me · Paraná, Argentina" width="100%" />
 </a>
