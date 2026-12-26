@@ -30,6 +30,10 @@
 
 <img src="./assets/con-esto-trabajo.svg" alt="What I work with. Backend: Java, Spring Boot, Python, FastAPI, Node.js, MySQL, MongoDB, R. Frontend: TypeScript, JavaScript, React, Tailwind, Vite, HTML, CSS. Tools: Linux, Git, Bash, Tauri, Supabase, Jira, Scrum." width="100%" />
 
+**And this is my website.** Click it to go in.
+
+<a href="https://matiasdagostino.me/en/"><img src="./assets/mi-pagina.gif" alt="A tour of matiasdagostino.me: the orange cursor types the headlines, a day with Teire goes by, and the videos play on an old TV." width="100%" /></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewtato/codewtato/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codewtato/codewtato/output/github-snake.svg">
