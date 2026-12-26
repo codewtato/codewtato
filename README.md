@@ -1,56 +1,34 @@
-<a href="https://matiasdagostino.me">
-  <img src="./assets/encabezado.svg" alt="Matías D'Agostino, Full-Stack Developer. Open to work." width="100%" />
-</a>
+<a href="https://matiasdagostino.me/en/"><img src="./assets/inicio.svg" alt="I build apps, websites and systems people actually use. Matías D'Agostino, Full-Stack Developer." width="100%" /></a>
 
 <p align="center">
-  <a href="https://matiasdagostino.me"><img src="./assets/btn-web.svg" alt="matiasdagostino.me" height="44" /></a>
-  <a href="https://useteire.app"><img src="./assets/btn-teire.svg" alt="Teire" height="44" /></a>
-  <a href="https://www.linkedin.com/in/matias-d-agostino-291380357"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>
-  <a href="https://www.youtube.com/@MatiasDagostino-c4y"><img src="./assets/btn-youtube.svg" alt="YouTube" height="44" /></a>
-  <a href="mailto:codewtato@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="44" /></a>
+  <a href="https://matiasdagostino.me/en/"><img src="./assets/ir-web.svg" alt="matiasdagostino.me" height="44" /></a>
+  <a href="https://useteire.app/en/"><img src="./assets/ir-teire.svg" alt="Teire" height="44" /></a>
+  <a href="https://www.linkedin.com/in/matias-d-agostino-291380357"><img src="./assets/ir-linkedin.svg" alt="LinkedIn" height="44" /></a>
+  <a href="https://www.youtube.com/@MatiasDagostino-c4y"><img src="./assets/ir-youtube.svg" alt="YouTube" height="44" /></a>
+  <a href="mailto:codewtato@gmail.com"><img src="./assets/ir-email.svg" alt="Email me" height="44" /></a>
 </p>
 
 <p align="center">
-  I build complete systems, from the database to the screen: APIs, interfaces and apps people actually use.<br/>
-  Programming technician (UTN) · Paraná, Argentina · open to full-time, freelance and collaborations.
+  Programming technician (UTN), based in Paraná, Argentina.<br/>
+  Available to join a team, and I take freelance work too.
 </p>
 
-<br/>
+<a href="https://useteire.app/en/"><img src="./assets/dia-con-teire.svg" alt="A day with Teire, my app. In the morning, it sorts your day. In the afternoon, you build with friends. At night, your AI agents work through the cards you line up." width="100%" /></a>
 
-<img src="./assets/t-teire.svg" alt="01 · Featured: Teire" width="100%" />
+**Teire is my app, and I built it on my own.** Notes, habits and live Spaces where people and AI agents work on the same boards. Agents like Claude Code, Codex, Gemini and Cursor join over MCP. It runs on Windows, Linux, Android and iPhone, and has over 1,100 downloads. Made with Tauri 2, TypeScript and Supabase.
 
-<a href="https://useteire.app">
-  <img src="./assets/teire.svg" alt="Teire: a live Space where your people and your AI agents build projects together. 1,300+ downloads since October, 100+ releases, 50+ MCP tools for AI agents, no ads or analytics." width="100%" />
-</a>
+<img src="./assets/titulo-proyectos.svg" alt="I also made these." width="100%" />
+<a href="https://gasistadagostino.com.ar/"><img src="./assets/proyecto-gasista.svg" alt="Gasista D'Agostino. My dad is a gas fitter. I built his site so people find him on Google." width="100%" /></a>
+<a href="https://github.com/codewtato/viringos-bar-web"><img src="./assets/proyecto-viringos.svg" alt="Viringo's Bar. Bookings and deposits for a bar. Java, Spring Boot and MySQL." width="100%" /></a>
+<a href="https://github.com/codewtato/tpi-programacion"><img src="./assets/proyecto-foodstore.svg" alt="Food Store. Food ordering. Python, FastAPI and React." width="100%" /></a>
+<a href="https://github.com/codewtato/tpi-ms2-solicitudes"><img src="./assets/proyecto-solicitudes.svg" alt="Request management. An old system cleaned up with tests. Python and pytest." width="100%" /></a>
 
-> **What I built:** a borderless canvas with notes, kanban, docs and arrows where everyone edits live; AI agents (Claude Code, Codex, Gemini, Cursor) join over MCP, split the cards, deliver with proof and review each other; per-Space permissions; Windows, Linux, Android and iPhone; continuous delivery with auto-updates. **Stack:** Tauri 2 · TypeScript · Supabase. Designed, built and shipped by me, end to end.
-
-<br/>
-
-<img src="./assets/t-proyectos.svg" alt="02 · More projects" width="100%" />
-
-<a href="https://github.com/codewtato/viringos-bar-web"><img src="./assets/p-viringos.svg" alt="Viringo's Bar: bar reservations and deposit management. Java, Spring Boot, MySQL, TypeScript." width="100%" /></a>
-<a href="https://github.com/codewtato/tpi-programacion"><img src="./assets/p-foodstore.svg" alt="Food Store: REST API in FastAPI and a React + TypeScript web." width="100%" /></a>
-<a href="https://github.com/codewtato/tpi-ms2-solicitudes"><img src="./assets/p-solicitudes.svg" alt="Request management: safe refactoring backed by tests. Python, pytest." width="100%" /></a>
-
-<br/>
-
-<img src="./assets/t-videos.svg" alt="03 · On video" width="100%" />
-
-<p>
-  <a href="https://youtu.be/_TogzDXgydc"><img src="./assets/v1.svg" alt="Video: Food Store, final delivery" width="49%" /></a>
-  <a href="https://youtu.be/8cQjU15Impg"><img src="./assets/v2.svg" alt="Video: Refactoring with tests" width="49%" /></a>
-  <a href="https://youtu.be/Nve0rOlY0BQ"><img src="./assets/v3.svg" alt="Video: Java and JPA" width="49%" /></a>
-  <a href="https://youtu.be/BQmNQFKR354"><img src="./assets/v4.svg" alt="Video: Search and sorting algorithms" width="49%" /></a>
+<img src="./assets/titulo-videos.svg" alt="And I explain them on video." width="100%" />
+<p align="center">
+  <a href="https://youtu.be/_TogzDXgydc"><img src="./assets/tele-1.svg" alt="Video: Food Store, final delivery" width="50%" /></a><a href="https://youtu.be/8cQjU15Impg"><img src="./assets/tele-2.svg" alt="Video: Refactoring with tests" width="50%" /></a><a href="https://youtu.be/Nve0rOlY0BQ"><img src="./assets/tele-3.svg" alt="Video: Java and JPA" width="50%" /></a><a href="https://youtu.be/BQmNQFKR354"><img src="./assets/tele-4.svg" alt="Video: Search and sorting algorithms" width="50%" /></a>
 </p>
 
-<br/>
-
-<img src="./assets/t-stack.svg" alt="04 · Stack" width="100%" />
-
-<img src="./assets/stack.svg" alt="Backend and data: Java, Spring, Python, FastAPI, Node.js, MySQL, MongoDB, R. Frontend: TypeScript, JavaScript, React, Tailwind, Vite, HTML, CSS. Tools: Linux, Git, Bash, Tauri, Supabase, Jira, Scrum." width="100%" />
-
-<br/>
+<img src="./assets/con-esto-trabajo.svg" alt="What I work with. Backend: Java, Spring Boot, Python, FastAPI, Node.js, MySQL, MongoDB, R. Frontend: TypeScript, JavaScript, React, Tailwind, Vite, HTML, CSS. Tools: Linux, Git, Bash, Tauri, Supabase, Jira, Scrum." width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewtato/codewtato/output/github-snake-dark.svg">
@@ -58,8 +36,4 @@
   <img alt="My contributions, eaten by a snake" src="https://raw.githubusercontent.com/codewtato/codewtato/output/github-snake-dark.svg" width="100%">
 </picture>
 
-<br/>
-
-<a href="mailto:codewtato@gmail.com">
-  <img src="./assets/cierre.svg" alt="Let's talk? codewtato@gmail.com · matiasdagostino.me · Paraná, Argentina" width="100%" />
-</a>
+<a href="mailto:codewtato@gmail.com"><img src="./assets/hablemos.svg" alt="Let's talk. codewtato@gmail.com" width="100%" /></a>
