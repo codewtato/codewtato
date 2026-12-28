@@ -86,39 +86,37 @@ for n, texto, fo, co in [('web', 'matiasdagostino.me', NAR, '#17120E'), ('teire'
 
 # 3 · un día con Teire
 s = Svg(880, 640, "This is Teire, my app. In the morning, it sorts your day. In the afternoon, you build with friends. At night, your AI agents keep working."); s.css.append(PEST)
-s.mas('<defs><clipPath id="r"><rect width="880" height="640" rx="28"/></clipPath><clipPath id="v"><path d="M88 650V232a20 20 0 0 1 20-20H772a20 20 0 0 1 20 20V650Z"/></clipPath>'
+s.mas('<defs><clipPath id="r"><rect width="880" height="640" rx="28"/></clipPath><clipPath id="v"><path d="M88 650V246a20 20 0 0 1 20-20H772a20 20 0 0 1 20 20V650Z"/></clipPath>'
       '<linearGradient id="c0" x2="0" y2="1"><stop stop-color="#8CC8F5"/><stop offset=".7" stop-color="#DDF0FB"/></linearGradient><linearGradient id="c1" x2="0" y2="1"><stop stop-color="#6E4AA8"/><stop offset=".58" stop-color="#F2795B"/><stop offset="1" stop-color="#FFC98A"/></linearGradient><linearGradient id="c2" x2="0" y2="1"><stop stop-color="#070B22"/><stop offset=".75" stop-color="#1A2360"/><stop offset="1" stop-color="#33408C"/></linearGradient></defs><g clip-path="url(#r)">')
-FASES = [('In the morning, it sorts your day.', "Today's list, your habits and your week, on one screen.", '08:00', 'manana', '#16243A', ('#6FB26A', '#4E9654')), ('In the afternoon, you build with friends.', "A live Space: notes, boards, charts and everyone's cursor.", '17:30', 'tarde', C, ('#7A3E5C', '#542448')), ("At night, you go to sleep.", "Your AI agents don't. They work through the cards you line up.", '22:10', 'noche', C, ('#0E1434', '#080C24'))]
+FASES = [('In the morning, it sorts your day.', "Today's list, your habits and your week, on one screen.", '08:00', 'manana', '#16243A', ('#6FB26A', '#4E9654')), ('In the afternoon, you build with friends.', "A live Space: notes, boards, charts and everyone's cursor.", '17:30', 'tarde', C, ('#7A3E5C', '#542448')), ("At night, you go to sleep.", "Your AI agents don't. Line up some cards and they work through them.", '22:10', 'noche', C, ('#0E1434', '#080C24'))]
 s.css.append('.f0{animation:f0 18s infinite}.f1{opacity:0;animation:f1 18s infinite}.f2{opacity:0;animation:f2 18s infinite}@keyframes f0{0%,31%{opacity:1}34%,97%{opacity:0}100%{opacity:1}}@keyframes f1{0%,31%{opacity:0}34%,64%{opacity:1}67%,100%{opacity:0}}@keyframes f2{0%,64%{opacity:0}67%,97%{opacity:1}100%{opacity:0}}')
 for i, (a, b, h, im, co, lo) in enumerate(FASES):
     astro = [f'<circle cx="150" cy="190" r="52" fill="#FFE278"/>', '<circle cx="770" cy="222" r="52" fill="#FFBE6E"/>', '<circle cx="176" cy="206" r="46" fill="#F3F0FF"/>' + ''.join(f'<circle cx="{(j * 137) % 880}" cy="{(j * 83) % 330}" r="{1.2 + j % 3 * .5}" fill="#fff" opacity=".8"/>' for j in range(1, 34))][i]
-    s.mas(f'<g class="f{i}"><rect width="880" height="640" fill="url(#c{i})"/>{astro}<path d="M0 470Q110 400 232 445T464 432T690 440T880 405V640H0Z" fill="{lo[0]}"/><path d="M0 540Q146 490 318 540T611 527T880 534V640H0Z" fill="{lo[1]}"/><g clip-path="url(#v)"><image href="{foto(f"teire-{im}-en.webp", 1232, 725)}" x="88" y="212" width="704" height="414.300"/><rect x="88" y="626" width="704" height="20" fill="{["#7BE08E", "#0E0E10", "#121214"][i]}"/></g>')
+    s.mas(f'<g class="f{i}"><rect width="880" height="640" fill="url(#c{i})"/>{astro}<path d="M0 470Q110 400 232 445T464 432T690 440T880 405V640H0Z" fill="{lo[0]}"/><path d="M0 540Q146 490 318 540T611 527T880 534V640H0Z" fill="{lo[1]}"/><g clip-path="url(#v)"><image href="{foto(f"teire-{im}-en.webp", 1232, 725)}" x="88" y="226" width="704" height="414.300"/></g>')
     s.t(440, 84, a, 43, co, anc='middle').t(440, 122, b, 23, co, 'X', anc='middle').mas(f'<rect x="28" y="572" width="104" height="44" rx="22" fill="#1B1B20"/>').t(80, 602, h, 23, C, 'B', anc='middle').mas('</g>')
 dorm = '<g class="f2" stroke="#17120E" stroke-width="3.4" stroke-linecap="round" fill="none"><rect x="10" y="18" width="42" height="28" fill="#FF6A3D" stroke="none"/><path d="M14 34q7 6 14 0"/><path d="M34 34q7 6 14 0"/></g>'
-s.mas(f'<g transform="translate(716 214)">{cursor(68, -2, 2, dorm)}</g></g>').guardar('dia-con-teire.svg')
+s.mas(f'<g transform="translate(716 228)">{cursor(68, -2, 2, dorm)}</g></g>').guardar('un-dia-con-teire.svg')
 
 # 4 · los otros proyectos
 V = '#6FDDA6'
 s = Svg(880, 150, 'I also made these.'); s.mas(f'<rect width="880" height="150" rx="28" fill="{V}"/>'); s.css.append(PEST); escribiendo(s, 40, 98, 'I also made these.', 72, N, V); s.guardar('titulo-proyectos.svg')
-for n, a, b, c in [('gasista', "Gasista D'Agostino", 'My dad is a gas fitter. I built his site so people find him on Google.', 'Visit'), ('viringos', "Viringo's Bar", 'Bookings and deposits for a bar. Java, Spring Boot and MySQL.', 'GitHub'), ('foodstore', 'Food Store', 'Food ordering. Python, FastAPI and React.', 'GitHub'), ('solicitudes', 'Request management', 'An old system cleaned up with tests. Python and pytest.', 'GitHub')]:
+for n, a, b, c in [('gasista', "Gasista D'Agostino", 'My dad is a gas fitter. I built his site so people find him on Google.', 'Visit'), ('viringos', "Viringo's Bar", 'Bookings for a bar, built by two of us. Java, Spring Boot and MySQL.', 'GitHub'), ('foodstore', 'Food Store', 'Food ordering. Python, FastAPI and React.', 'GitHub'), ('solicitudes', 'Request management', 'An old system cleaned up with tests, by two of us. Python and pytest.', 'GitHub')]:
     w = ancho(c, 23, 'B', -.02) + 44; s = Svg(880, 128, f'{a}. {b}')
-    s.mas(f'<rect width="880" height="128" rx="28" fill="{V}"/>').t(40, 62, a, 46, N, ls=-.04).t(40, 98, b, 22, N, 'X').mas(f'<rect x="{846 - w:.0f}" y="38" width="{w:.0f}" height="52" rx="26" fill="{N}"/>').t(846 - w / 2, 72, c, 23, C, 'B', anc='middle').guardar(f'proyecto-{n}.svg')
+    s.mas(f'<rect width="880" height="128" rx="28" fill="{V}"/>').t(40, 62, a, 46, N, ls=-.04).t(40, 98, b, 22, N, 'X').mas(f'<rect x="{846 - w:.0f}" y="38" width="{w:.0f}" height="52" rx="26" fill="{N}"/>').t(846 - w / 2, 72, c, 23, C, 'B', anc='middle').guardar(f'obra-{n}.svg')
 
-# 5 · los videos, cada uno en su tele
-M = '#1D1147'
-s = Svg(880, 150, 'And I explain them on video.'); s.mas(f'<rect width="880" height="150" rx="28" fill="{M}"/>'); s.css.append(PEST); escribiendo(s, 40, 97, 'And I explain them on video.', 60, C, M); s.guardar('titulo-videos.svg')
-for i, (v, a, b, luz) in enumerate([(1, 'Food Store, final delivery', '8 minutes, in Spanish', '#FF8A5C'), (4, 'Refactoring with tests', '13 minutes, in Spanish', '#6FDDA6'), (6, 'Java and JPA', '11 minutes, in Spanish', '#B79BFF'), (8, 'Search and sorting algorithms', '12 minutes, in Spanish', '#FFA94D')], 1):
-    s = Svg(440, 440, f'Video: {a}'); s.mas(f'<g transform="translate({0 if i % 2 else 10} 0)">')
-    s.mas(f'<defs><radialGradient id="l"><stop stop-color="{luz}" stop-opacity=".5"/><stop offset="1" stop-color="{luz}" stop-opacity="0"/></radialGradient><linearGradient id="k" x2="0" y2="1"><stop stop-color="#FFF6E4"/><stop offset="1" stop-color="#E8DAC0"/></linearGradient><clipPath id="p"><rect x="50" y="86" width="268" height="201" rx="20"/></clipPath><clipPath id="r"><rect width="430" height="432" rx="28"/></clipPath></defs><g clip-path="url(#r)"><rect width="430" height="432" fill="{M}"/><ellipse cx="215" cy="190" rx="330" ry="240" fill="url(#l)"/></g>'
-          '<path d="M196 74L158 24M234 74L272 24" stroke="#D9D4C8" stroke-width="5" stroke-linecap="round"/><circle cx="158" cy="24" r="7" fill="#FF6A3D"/><circle cx="272" cy="24" r="7" fill="#FF6A3D"/><path d="M96 296l-9 34M334 296l9 34" stroke="#C8B796" stroke-width="11" stroke-linecap="round"/>'
-          '<rect x="30" y="68" width="370" height="242" rx="34" fill="#C8B796"/><rect x="30" y="68" width="370" height="236" rx="34" fill="url(#k)"/><rect x="44" y="80" width="280" height="213" rx="26" fill="#1B1712"/>'
-          f'<g clip-path="url(#p)"><image href="{foto(f"v{v}.webp", 536, 402, 78)}" x="50" y="86" width="268" height="201"/></g><circle cx="88" cy="248" r="25" fill="{C}"/><path d="M81 236v24l20-12z" fill="{N}"/>'
-          f'<circle cx="362" cy="116" r="24" fill="#2A231B"/><path d="M362 116V98" stroke="#FFF6E4" stroke-width="5" stroke-linecap="round" transform="rotate({i * 45} 362 116)"/><circle cx="362" cy="166" r="14" fill="#2A231B"/>' + ''.join(f'<path d="M342 {y}h40" stroke="#8f8067" stroke-width="4"/>' for y in range(200, 284, 12)))
-    s.t(30, 370, a, 25, C, 'B').t(30, 402, b, 20, '#CFC6EA', 'X').mas('</g>').guardar(f'tele-{i}.svg')
+# 5 · los videos, cada uno en una hoja de almanaque
+M = '#18181C'
+s = Svg(880, 150, 'And I explain them on video.'); s.mas(f'<rect width="880" height="150" rx="28" fill="{M}"/>'); s.css.append(PEST); escribiendo(s, 40, 97, 'And I explain them on video.', 60, C, M); s.guardar('titulo-video.svg')
+for i, (v, a, b, k) in enumerate([(1, 'Food Store, final delivery', '8 minutes, in Spanish', '#F1E9DA'), (4, 'Refactoring with tests', '13 minutes, in Spanish', '#6FDDA6'), (6, 'Java and JPA', '11 minutes, in Spanish', '#B79BFF'), (5, 'Object-oriented programming', '7 minutes, in Spanish', '#FF8FC0')], 1):
+    s = Svg(440, 440, f'Video: {a}'); s.mas(f'<g transform="translate({0 if i % 2 else 10} 0)"><defs><clipPath id="p"><rect x="44" y="92" width="342" height="222" rx="14"/></clipPath></defs><rect width="430" height="430" rx="28" fill="{M}"/>'
+          f'<rect x="22" y="44" width="386" height="370" rx="28" fill="#2B2B31"/><rect x="38" y="56" width="354" height="344" rx="20" fill="{k}" opacity=".45"/><rect x="34" y="50" width="362" height="344" rx="20" fill="{k}"/>'
+          f'<g clip-path="url(#p)"><image href="{foto(f"v{v}.webp", 684, 513, 78)}" x="44" y="76" width="342" height="256.500"/></g><circle cx="84" cy="274" r="27" fill="{k}"/><path d="M76 260v28l24-14z" fill="{N}"/>')
+    s.mas(''.join(f'<circle cx="{x}" cy="71" r="8" fill="{N}"/><rect x="{x - 6}" y="26" width="12" height="46" rx="6" fill="none" stroke="#D6D2C8" stroke-width="5"/>' for x in (106, 324)))
+    s.t(50, 347, a, 24, N, 'B').t(50, 376, b, 20, N, 'X').mas('</g>').guardar(f'hoja-{i}.svg')
 
 # 6 · el stack
-s = Svg(880, 854, 'What I work with. Backend: Java, Spring Boot, Python, FastAPI, Node.js, MySQL, MongoDB, R. Frontend: TypeScript, JavaScript, React, Tailwind, Vite, HTML, CSS. Tools: Linux, Git, Bash, Tauri, Supabase, Jira, Scrum.'); s.css.append(PEST + '.ab{animation:ab 6s infinite}.ar{animation:ar 6s infinite}@keyframes ab{0%,8%,100%{transform:translateX(26px)}20%,88%{transform:none}}@keyframes ar{0%,8%,100%{transform:translateX(-26px)}20%,88%{transform:none}}')
-for i, (a, b, co, chips) in enumerate([('BACK', 'END', '#FFD23F', 'Java,Spring Boot,Python,FastAPI,Node.js,MySQL,MongoDB,R'), ('FRONT', 'END', '#8CCBFF', 'TypeScript,JavaScript,React,Tailwind,Vite,HTML,CSS'), ('TO', 'OLS', '#FFA8CB', 'Linux,Git,Bash,Tauri,Supabase,Jira,Scrum')]):
+s = Svg(880, 854, 'What I work with. Backend: Java, Spring Boot, Python, FastAPI, Node.js, MySQL, MongoDB, R. Frontend: TypeScript, JavaScript, React, Tailwind, Vite, HTML, CSS. Tools: Linux, Git, Bash, Tauri, Supabase, Jira, Trello, Scrum.'); s.css.append(PEST + '.ab{animation:ab 6s infinite}.ar{animation:ar 6s infinite}@keyframes ab{0%,8%,100%{transform:translateX(26px)}20%,88%{transform:none}}@keyframes ar{0%,8%,100%{transform:translateX(-26px)}20%,88%{transform:none}}')
+for i, (a, b, co, chips) in enumerate([('BACK', 'END', '#FFD23F', 'Java,Spring Boot,Python,FastAPI,Node.js,MySQL,MongoDB,R'), ('FRONT', 'END', '#8CCBFF', 'TypeScript,JavaScript,React,Tailwind,Vite,HTML,CSS'), ('TO', 'OLS', '#FFA8CB', 'Linux,Git,Bash,Tauri,Supabase,Jira,Trello,Scrum')]):
     y = i * 288; s.mas(f'<rect y="{y}" width="880" height="278" rx="28" fill="{co}"/>'); A, B = ancho(a, 112, 'T', -.05), ancho(b, 112, 'T', -.05); H = 78; x = (880 - A - B - H) / 2
     s.mas(f'<g class="ab" style="animation-delay:{i * .5}s">').t(x, y + 122, a, 112, N).mas(f'</g><g class="ar" style="animation-delay:{i * .5}s">').t(x + A + H, y + 122, b, 112, N).mas(f'</g><g transform="translate({x + A + H / 2 - 2:.0f} {y + 124})">{cursor(84)}</g>')
     ks = [(c, ancho(c, 24, 'B', -.02) + 36) for c in chips.split(',')]
@@ -129,7 +127,7 @@ for i, (a, b, co, chips) in enumerate([('BACK', 'END', '#FFD23F', 'Java,Spring B
         x = (880 - w + 9) / 2
         for c, k in f: s.mas(f'<rect x="{x:.1f}" y="{yy}" width="{k:.1f}" height="46" rx="23" fill="{N}"/>').t(x + k / 2, yy + 31, c, 24, C, 'B', anc='middle'); x += k + 9
         yy += 55
-s.guardar('con-esto-trabajo.svg')
+s.guardar('con-que-trabajo.svg')
 
 # 7 · cierre
 s = Svg(880, 450, "Let's talk. codewtato@gmail.com"); s.css.append(PEST + '.sa{animation:sa 5s infinite}@keyframes sa{0%,70%,86%,100%{transform:none}78%{transform:translateY(-34px)}}')
